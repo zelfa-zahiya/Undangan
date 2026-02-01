@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= COVER ================= -->
+<section class="cover" id="cover">
+  <div class="cover-overlay"></div>
+  <div class="cover-card">
+    <p class="subtitle">Undangan Pernikahan</p>
+    <h1 class="nama">Amelia & Rizky</h1>
+    <button id="openInvitation" class="btn">Buka Undangan</button>
+  </div>
+</section>
+
+<!-- ================= MAIN CONTENT ================= -->
+<main id="mainContent" class="hidden">
+
+  <!-- INFO + COUNTDOWN -->
+  <section class="section">
+    <div class="box">
+      <h2 class="nama">Amelia & Rizky</h2>
+      <p class="date">08 Februari 2026</p>
+      <div class="countdown">
+        <div class="cd-box"><span id="days">00</span><small>Hari</small></div>
+        <div class="cd-box"><span id="hours">00</span><small>Jam</small></div>
+        <div class="cd-box"><span id="minutes">00</span><small>Menit</small></div>
+        <div class="cd-box"><span id="seconds">00</span><small>Detik</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMPELAI -->
+  <section class="section">
+    <div class="box profile">
+      <img src="amelia.jpeg" alt="Pengantin Wanita">
+      <h3>Amelia Inggamal, S.E.</h3>
+      <p>Putri dari<br>Bapak Ujang Inggamal & Ibu Nurliati</p>
+    </div>
+    <div class="box profile">
+      <img src="rizky.jpeg" alt="Pengantin Pria">
+      <h3>Rizky Kurniawan</h3>
+      <p>Putra dari<br>Bapak Edhi Baskoro & Ibu Kusuma Wardyani</p>
+    </div>
+  </section>
+
+  <!-- ACARA -->
+  <section class="section">
+    <div class="box">
+      <h3>Akad Nikah</h3>
+      <p>08 Februari 2026</p>
+      <p> 10.00 - 12.00 WIB</p>
+      <a href="https://maps.google.com/?q=SMKN+65+Jakarta+Timur" target="_blank" class="map-link">Lihat Peta</a>
+    </div>
+    <div class="box">
+      <h3>Resepsi Pernikahan</h3>
+      <p>08 Februari 2026</p>
+      <p>14.00 - 18.00 WIB</p>
+      <a href="https://maps.google.com/?q=SMKN+65+Jakarta+Timur" target="_blank" class="map-link">Lihat Peta</a>
+    </div>
+  </section>
+
+  <!-- WEDDING GIFT -->
+  <section class="section">
+    <div class="box">
+      <h3>Wedding Gift</h3>
+      <img src="logo dana.jpeg" class="dana-logo" alt="DANA">
+      <p id="danaNumber">+62 813 1679 5709</p>
+      <p>a.n ZELFA ZAHIYA AGUSTINA</p>
+      <button onclick="copyDana()" class="btn">Salin Nomor</button>
+    </div>
+  </section>
+
+  <!-- WEDDING MOMENT -->
+  <section class="section">
+    <div class="box">
+      <h3>Wedding Moment</h3>
+      <div class="slider" id="slider">
+        <button class="slide-btn" onclick="prevSlide()">‹</button>
+        <img id="slideImage" src="moment1.jpeg" alt="Wedding Moment">
+        <button class="slide-btn" onclick="nextSlide()">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="section" id="reservasi">
+    <div class="box rsvp-box">
+      <h2 class="section-title">Reservasi Kehadiran</h2>
+      <p class="section-subtitle">Mohon konfirmasi kehadiran dan kirimkan ucapan terbaik</p>
+
+      <form id="rsvpForm">
+        <input type="text" id="rsvpNama" placeholder="Nama Anda" required>
+        <textarea id="rsvpUcapan" rows="4" placeholder="Ucapan untuk kedua mempelai" required></textarea>
+
+        <div class="attendance">
+          <label class="attendance-btn">
+            <input type="radio" name="kehadiran" value="Hadir" checked>
+            <span>Hadir</span>
+          </label>
+
+          <label class="attendance-btn">
+            <input type="radio" name="kehadiran" value="Tidak Hadir">
+            <span>Tidak Hadir</span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-primary">Kirim Ucapan</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- UCAPAN -->
+  <div class="ucapan-list">
+    <h3>Ucapan & Doa</h3>
+    <div id="ucapanContainer"></div>
+  </div>
+
+  <footer>
+    Created by Zelfa Zahiya Agustina XII PPLG 2
+  </footer>
+</main>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
